@@ -1,0 +1,8 @@
+{"file": ".trellis/spec/backend/index.md", "reason": "Backend persistence and store behavior overview for UserDefaults-backed settings and clipboard history trimming."}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "Capacity settings will add persisted UserDefaults-backed configuration and must preserve compatibility/sanitization expectations."}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "History trimming, image cleanup, and Swift build expectations for service-level changes."}
+{"file": ".trellis/spec/frontend/index.md", "reason": "SwiftUI settings UI overview and required UI guideline index."}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "Settings section and control styling should follow existing SwiftUI component conventions."}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "New observable settings store wiring must follow app composition and injected store conventions."}
+{"file": ".trellis/spec/frontend/type-safety.md", "reason": "Capacity picker/custom value types and bindings should be modeled with Swift enums/structs safely."}
+{"file": ".trellis/tasks/04-24-configurable-history-capacity/prd.md", "reason": "Feature requirements, chosen UX, acceptance criteria, and out-of-scope boundaries."}

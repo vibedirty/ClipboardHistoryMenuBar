@@ -1,0 +1,7 @@
+{"file": ".trellis/spec/frontend/index.md", "reason": "Review SwiftUI list row rendering and UI quality expectations."}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "Review SwiftUI subview and native control conventions."}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "Review shared store and view-local state boundaries."}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Review UI behavior and build validation requirements."}
+{"file": ".trellis/spec/backend/index.md", "reason": "Review store/image-file behavior in the native service layer."}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "Review image-file persistence and cleanup conventions."}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Review main-actor store safety and Swift build expectations."}

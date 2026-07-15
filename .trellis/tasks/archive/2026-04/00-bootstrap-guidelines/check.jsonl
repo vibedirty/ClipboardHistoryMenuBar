@@ -1,0 +1,14 @@
+{"file": ".trellis/spec/backend/index.md", "reason": "Backend spec index and quality checklist for bootstrap review"}
+{"file": ".trellis/spec/backend/directory-structure.md", "reason": "Verify backend-style documentation matches actual package/source layout"}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "Verify persistence documentation matches UserDefaults, Codable, and image-file conventions"}
+{"file": ".trellis/spec/backend/error-handling.md", "reason": "Verify error handling documentation matches store and LAN API behavior"}
+{"file": ".trellis/spec/backend/logging-guidelines.md", "reason": "Verify logging documentation matches current no-logging convention"}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Verify backend-style quality rules are concrete and repository-specific"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "Frontend spec index and quality checklist for bootstrap review"}
+{"file": ".trellis/spec/frontend/directory-structure.md", "reason": "Verify frontend documentation matches actual SwiftUI/AppKit layout"}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "Verify component documentation matches current SwiftUI/AppKit conventions"}
+{"file": ".trellis/spec/frontend/hook-guidelines.md", "reason": "Verify stateful UI documentation matches SwiftUI property wrapper and Combine usage"}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "Verify state ownership documentation matches AppDelegate/store patterns"}
+{"file": ".trellis/spec/frontend/type-safety.md", "reason": "Verify type-safety documentation matches Swift model/DTO patterns"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Verify frontend quality rules are concrete and repository-specific"}
+{"file": ".trellis/spec/guides/index.md", "reason": "General thinking guide index for cross-layer and reuse checks"}

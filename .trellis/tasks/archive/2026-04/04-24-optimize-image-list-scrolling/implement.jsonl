@@ -1,0 +1,7 @@
+{"file": ".trellis/spec/frontend/index.md", "reason": "SwiftUI list row rendering and UI quality expectations."}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "Guidance for private SwiftUI subviews, callbacks, native controls, and accessibility."}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "Guidance for view-local state versus shared observable store state."}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Build and UI behavior quality checks for SwiftUI changes."}
+{"file": ".trellis/spec/backend/index.md", "reason": "Clipboard image files and store behavior live in the native service layer."}
+{"file": ".trellis/spec/backend/database-guidelines.md", "reason": "Application Support image-file persistence and cleanup conventions."}
+{"file": ".trellis/spec/backend/quality-guidelines.md", "reason": "Main-actor store safety and Swift build expectations."}

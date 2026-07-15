@@ -1,0 +1,10 @@
+.DS_Store
+/.build
+/.cache
+/dist
+/Packages
+xcuserdata/
+DerivedData/
+/.swiftpm
+.netrc
+.ace-tool/

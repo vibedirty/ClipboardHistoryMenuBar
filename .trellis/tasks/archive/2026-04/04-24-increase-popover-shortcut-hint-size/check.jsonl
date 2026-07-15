@@ -1,0 +1,3 @@
+{"file": ".trellis/spec/frontend/index.md", "reason": "Review SwiftUI popover UI quality expectations."}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "Review native SwiftUI component styling."}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Review build and UI quality checks."}
